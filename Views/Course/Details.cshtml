@@ -1,0 +1,24 @@
+﻿@model UCMS.Models.Course
+
+@{
+    ViewData["Title"] = "Course Details";
+}
+
+<h2>Course Details</h2>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">Course Code</dt>
+    <dd class="col-sm-9">@Model.Code</dd>
+
+    <dt class="col-sm-3">Course Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+
+    <dt class="col-sm-3">Instructor</dt>
+    <dd class="col-sm-9">@Model.Instructor</dd>
+
+    <dt class="col-sm-3">Credits</dt>
+    <dd class="col-sm-9">@Model.Credits</dd>
+</dl>
+
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

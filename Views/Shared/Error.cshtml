@@ -1,0 +1,20 @@
+@{
+    ViewData["Title"] = "Error";
+}
+
+<h1 class="text-danger">An Error Occurred</h1>
+<hr />
+
+@* Your /Home/Error view should display: <p>@TempData["ErrorMessage"]</p> *@
+@if (TempData["ErrorMessage"] != null)
+{
+    <div class="alert alert-danger">
+        <p>@TempData["ErrorMessage"]</p>
+    </div>
+}
+else
+{
+    <p>An unexpected error occurred. Please contact the system administrator.</p>
+}
+
+<a asp-controller="Home" asp-action="Index" class="btn btn-secondary mt-2">Go to Home</a>

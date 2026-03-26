@@ -1,0 +1,37 @@
+@model List<UCMS.Models.Course>
+
+@{
+    ViewData["Title"] = "Courses";
+}
+
+<h2>UCMS - Course List</h2>
+<hr />
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Code</th>
+            <th>Course Name</th>
+            <th>Instructor</th>
+            <th>Credits</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var course in Model)
+        {
+            <tr>
+                <td>@course.Code</td>
+                <td>@course.Name</td>
+                <td>@course.Instructor</td>
+                <td>@course.Credits</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@course.Id" class="btn btn-sm btn-info">Details</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<hr />
+<a asp-action="ThrowError" class="btn btn-danger">Pretend to delete a course</a>

@@ -1,0 +1,24 @@
+﻿@model UCMS.Models.Student
+
+@{
+    ViewData["Title"] = "Student Profile";
+}
+
+<h2>Student Profile</h2>
+<hr />
+
+<dl class="row">
+    <dt class="col-sm-3">Student ID</dt>
+    <dd class="col-sm-9">@Model.StudentId</dd>
+
+    <dt class="col-sm-3">Full Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+
+    <dt class="col-sm-3">Program</dt>
+    <dd class="col-sm-9">@Model.Program</dd>
+
+    <dt class="col-sm-3">Email</dt>
+    <dd class="col-sm-9">@Model.Email</dd>
+</dl>
+
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

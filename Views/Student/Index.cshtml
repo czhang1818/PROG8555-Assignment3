@@ -1,0 +1,34 @@
+﻿@model List<UCMS.Models.Student>
+
+@{
+    ViewData["Title"] = "Students";
+}
+
+<h2>UCMS - Student List</h2>
+<hr />
+
+<table class="table table-bordered table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Student ID</th>
+            <th>Full Name</th>
+            <th>Program</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.StudentId</td>
+                <td>@student.Name</td>
+                <td>@student.Program</td>
+                <td>@student.Email</td>
+                <td>
+                    <a asp-action="Profile" asp-route-id="@student.Id" class="btn btn-sm btn-info">Profile</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
